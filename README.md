@@ -1,163 +1,160 @@
-SkillYatra - An EdTech Website 🚀
+SkillYatra – EdTech Learning Platform
 
-SkillYatra is a feature-rich, modern EdTech platform that allows users to create, consume, and rate educational content. Built using the MERN stack, it provides a seamless and interactive learning experience, empowering instructors to showcase expertise and learners to access high-quality content globally.
 
-🌐 Live Demo: SkillYatra Website
 
----
 
-Table of Contents 📖
 
-Introduction
 
-Key Features
 
-System Architecture
+
+SkillYatra is a full-stack EdTech learning platform that enables students to explore courses and instructors to manage educational content. The platform is designed to provide an interactive and user-friendly online learning experience.
+
+Live Demo
+
+Frontend:
+Add your deployed link here
+
+Backend API:
+Add backend deployment link
+
+Example:
+
+Frontend: https://skillyatra.vercel.app
+Backend: https://skillyatra-api.onrender.com
+Features
+
+User Authentication (Signup / Login)
+
+Student and Instructor Roles
+
+Course Creation and Management
+
+Secure Authentication using JWT
+
+RESTful APIs
+
+Responsive UI
+
+Course Enrollment System
 
 Tech Stack
+Frontend
 
-Installation & Setup
+React.js
 
-Screenshots
+HTML5
 
-Future Enhancements
+CSS3
 
-Contributing
+JavaScript
 
-License
+Backend
 
----
+Node.js
 
-Introduction
-
-SkillYatra is a fully functional EdTech platform tailored for modern online education. It combines a modular frontend with robust backend integrations, enabling scalable and engaging learning applications. The project is designed to empower developers to create feature-rich educational platforms with ease.
-
-Key Features ✨
-
-Customizable UI Components: Reusable React components like Navbar, Footer, and Course Cards.
-
-Secure Authentication & Profile Management: Role-based access, OTP verification, and password management.
-
-Payment & Enrollment Workflows: Smooth course purchase, enrollment, and progress tracking.
-
-API-Driven Backend: Well-structured routes and models for courses, categories, reviews, and user data.
-
-State Management & Hooks: Efficient global state handling with Redux slices and custom hooks.
-
-Cloud-based Media Management: Integration with Cloudinary for storing and serving media content.
-
-Markdown Support: Course content is stored in Markdown for easy formatting and display.
-
-Scalable Architecture: Clear separation of concerns with extensibility for future features.
-
----
-
-System Architecture 🏗️
-
-The platform follows a client-server architecture with three main components:
-
-Front-end
-
-ReactJS based frontend provides a responsive UI with pages for:
-
-Students: Homepage, Course List, Wishlist, Cart & Checkout, Course Content, User Profile & Edit.
-
-Instructors: Dashboard, Course Management, Insights, Profile Management.
-
-Admin (Future Scope): Dashboard, Instructor Management, Analytics, and other management tools.
-
-Back-end
-
-NodeJS & Express backend handles:
-
-User authentication & authorization with JWT and OTP verification.
-
-Course management: CRUD operations for courses.
-
-Payment integration via Razorpay for enrollment.
-
-Cloud-based media management with Cloudinary.
-
-Storing course content in Markdown for flexible rendering.
+Express.js
 
 Database
 
-MongoDB is used as a NoSQL database to store user data, courses, reviews, and payment records.
+MongoDB
 
----
+Tools
 
-Tech Stack 🛠️
+Git
 
-Frontend: ReactJS, Redux, Tailwind CSS
+GitHub
 
-Backend: NodeJS, ExpressJS
+REST APIs
 
-Database: MongoDB
+Project Architecture
+SkillYatra-EdTech
+│
+├── Client
+│   ├── src
+│   ├── public
+│   └── package.json
+│
+├── Server
+│   ├── controllers
+│   ├── models
+│   ├── routes
+│   ├── middleware
+│   └── config
+│
+└── README.md
+Installation
+1. Clone the repository
+git clone https://github.com/codeplash/SkillYatra-EdTech.git
+2. Navigate to project directory
+cd SkillYatra-EdTech
+3. Install dependencies
 
-Authentication: JWT, OTP Verification
+Frontend
 
-Payment Gateway: Razorpay
-
-Media Storage: Cloudinary
-
-Deployment: Vercel
-
----
-
-Installation & Setup ⚡
-
-Clone the repository:
-
-git clone https://github.com/yourusername/skillyatra.git
-cd skillyatra
-
-
-Backend Setup:
-
-cd backend
+cd Client
 npm install
-cp .env.example .env  # configure environment variables
+
+Backend
+
+cd ../Server
+npm install
+4. Setup Environment Variables
+
+Create .env file inside Server
+
+PORT=5000
+MONGODB_URL=your_mongodb_connection
+JWT_SECRET=your_secret_key
+5. Run the application
+
+Backend
+
 npm run dev
 
+Frontend
 
-Frontend Setup:
-
-cd frontend
-npm install
 npm start
+Screenshots
 
+Add screenshots to make the project visually appealing.
 
-Access the app:
-Open http://localhost:3000
- in your browser.
+Example structure:
 
----
+screenshots/
+home.png
+courses.png
+dashboard.png
 
+Then embed them:
 
-Future Enhancements 🚀
+![Home](screenshots/home.png)
+![Courses](screenshots/courses.png)
+![Dashboard](screenshots/dashboard.png)
+Future Enhancements
 
-Real-time chat between students and instructors
+Payment Gateway Integration
 
-AI-powered course recommendations
+Course Progress Tracking
 
-Multi-language support
+Instructor Analytics Dashboard
 
-Admin panel for enhanced analytics and management
+Admin Panel
 
----
+Video Streaming Optimization
 
-Contributing 🤝
+Author
 
-We welcome contributions!
+Abhishek
+B.Tech – Computer Science & Engineering
 
-Fork the repository
+Connect With Me
 
-Create a branch (git checkout -b feature/YourFeature)
+LinkedIn:
+Add your profile link
 
-Commit your changes (git commit -m 'Add some feature')
+GitHub:
+https://github.com/codeplash
 
-Push to the branch (git push origin feature/YourFeature)
+License
 
-Open a Pull Request
-
-# SkillYatra-EdTech
+This project is developed for educational and portfolio purposes.
